@@ -1,0 +1,159 @@
+.admin-archivos-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.admin-archivos-container h2 {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-size: 2rem;
+  color: #333;
+}
+
+.admin-archivos-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Estilos comunes para ambos formularios */
+.archivo-form, .password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.archivo-form h3, .password-form h3 {
+  margin-top: 0;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+/* --- ESTILOS ACTUALIZADOS PARA EL FORMULARIO DE CONTRASEÑA --- */
+
+.password-form p {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.password-input-group {
+  display: flex; /* <-- La clave para ponerlos en línea */
+  gap: 0.5rem;   /* <-- Espacio entre el input y el botón */
+}
+
+.password-input-group input {
+  flex-grow: 1; /* <-- Hace que el input ocupe el espacio disponible */
+  width: auto;
+}
+
+.password-input-group button {
+  flex-shrink: 0; /* <-- Evita que el botón se encoja */
+}
+
+/* ----------------------------------------------------------- */
+
+.archivo-form input, .password-form input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.form-group-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.form-group-checkbox input {
+  width: auto;
+}
+
+.archivo-form button, .password-form button {
+  padding: 0.8rem;
+  background-color: #f28705;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.archivos-list {
+  grid-column: 1 / -1;
+}
+
+.archivos-list h3 {
+  margin-top: 0;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.5rem;
+}
+
+.archivo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.archivo-item span {
+  font-weight: 500;
+  word-break: break-all;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+  margin-left: 1rem;
+}
+
+.volver-btn {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.error-message {
+  color: #D8000C;
+  background-color: #FFD2D2;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.success-message {
+  color: #4F8A10;
+  background-color: #DFF2BF;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+@media (max-width: 992px) {
+  .admin-archivos-content {
+    grid-template-columns: 1fr;
+  }
+}

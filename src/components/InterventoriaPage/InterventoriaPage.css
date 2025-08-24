@@ -1,0 +1,88 @@
+.interventoria-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #f4f4f4;
+  font-family: 'Georgia', 'Times New Roman', Times, serif;
+}
+
+.editor-section {
+  flex: 1;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+  margin: 0 auto; /* Centra el formulario cuando es la única vista */
+}
+
+/* ... (los estilos para h2, label, input, textarea, submit-reporte son los mismos de antes) ... */
+.editor-section h2 {
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  border-bottom: 2px solid #00234B;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.editor-section label {
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.editor-section input[type="text"],
+.editor-section input[type="date"],
+.editor-section textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: 'Arial', sans-serif;
+  font-size: 1rem;
+}
+
+.editor-section input[type="file"] {
+    margin-top: 0.5rem;
+    font-family: 'Arial', sans-serif;
+}
+
+.submit-reporte {
+  margin-top: 2rem;
+  padding: 0.8rem;
+  background-color: #F37F21;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.modo-edicion {
+    position: relative;
+    padding-top: 4rem; 
+    display: block; /* Para que el formulario se centre bien */
+}
+
+.volver-btn {
+    position: absolute;
+    top: 1rem;
+    left: 2rem;
+    background: #6c757d;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+@media (max-width: 1024px) {
+  .interventoria-container {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,155 @@
+.archivo-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+.archivo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 1rem;
+}
+
+.archivo-header h1 {
+  margin: 0;
+}
+
+.ani-access-btn {
+  background-color: #f28705;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.ani-access-btn:hover {
+  background-color: #e07b04;
+}
+
+.search-bar {
+  margin-bottom: 2rem;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.archivo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.archivo-card {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border: 1px solid #eee;
+}
+
+.archivo-icon {
+  font-size: 3rem;
+  margin-right: 1.5rem;
+  color: #00234B;
+}
+
+.archivo-info h3 {
+  margin: 0 0 0.5rem 0;
+  color: #00234B;
+}
+
+.archivo-actions .action-btn {
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.action-btn.view {
+  background-color: #f28705;
+}
+
+.action-btn.download {
+  background-color: #28a745;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 2rem 0;
+}
+
+.protected-files h2 {
+    color: #0056b3;
+}
+
+/* --- ESTILOS PARA EL CONTENIDO DEL MODAL DE CONTRASEÑA --- */
+.password-modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.password-modal-content h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #f28705;
+}
+
+.password-modal-content p {
+  margin: 0.5rem 0 1rem 0;
+  color: #555;
+}
+
+.password-modal-content input {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1.2rem;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.unlock-button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.5rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #f28705;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.error-message-modal {
+  color: #D8000C;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+
+@media (max-width: 768px) {
+  .archivo-grid {
+    grid-template-columns: 1fr;
+  }
+}

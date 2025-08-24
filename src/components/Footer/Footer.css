@@ -1,0 +1,89 @@
+.site-footer {
+  background-color: #212529;
+  color: #adb5bd;
+  padding: 3rem 2rem;
+  font-size: 0.9rem;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding-bottom: 2rem;
+}
+
+.footer-column h4 {
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #495057;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+.footer-column p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.logo-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-logo {
+  width: 150px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.social-links a {
+  color: #adb5bd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #fff;
+}
+
+.certifications-container {
+  max-width: 1400px;
+  margin: 2rem auto 0 auto;
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid #495057;
+}
+
+.cert-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.cert-logos img {
+  height: 50px;
+  width: auto;
+}
+
+.certifications-container p {
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+}

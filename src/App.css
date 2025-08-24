@@ -1,0 +1,74 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --- BARRA DE ADMINISTRADOR --- */
+.admin-bar {
+  /* Hacemos el fondo transparente */
+  background-color: transparent; 
+  /* Añadimos un borde superior e inferior con el color naranja */
+  border-top: 2px solid #f28705;
+  border-bottom: 2px solid #f28705;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem; /* Aumentamos un poco el espacio */
+  margin: 1rem 0; /* Añadimos margen para separarlo del contenido */
+}
+
+.admin-nav-btn {
+  /* Nuevo color de fondo para los botones */
+  background-color: #f28705; 
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem; /* Hacemos la letra un poco más grande */
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px; /* Un poco más redondeado */
+  transition: transform 0.2s ease;
+}
+
+.admin-nav-btn:hover {
+  transform: scale(1.05); /* Efecto de crecimiento al pasar el mouse */
+}
+
+/* Contenedor principal del contenido de la página */
+.content {
+  padding: 1rem; 
+}

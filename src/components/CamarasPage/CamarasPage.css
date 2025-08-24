@@ -1,0 +1,80 @@
+.camaras-container {
+  padding: 2rem;
+  background-color: #1e2024; /* Fondo oscuro tipo sala de monitoreo */
+  color: #f0f0f0;
+  min-height: 100vh;
+}
+
+.camaras-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.camaras-grid {
+  display: grid;
+  /* Crea una cuadrícula responsive: se ajusta para mostrar columnas de al menos 400px */
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1.5rem;
+}
+
+.camara-feed {
+  background-color: #2a2d32;
+  border: 1px solid #444;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.camara-feed:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 150, 255, 0.3);
+  border-color: #0096FF;
+}
+
+.camara-video {
+  width: 100%;
+  height: auto;
+  display: block;
+  background-color: #000;
+}
+
+.camara-caption {
+  display: flex;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.camara-caption h4 {
+  margin: 0;
+  margin-left: 0.75rem;
+  font-weight: 500;
+}
+
+.live-indicator {
+  width: 12px;
+  height: 12px;
+  background-color: #ff4d4d;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #ff4d4d;
+  /* Animación de parpadeo */
+  animation: pulse 1.5s infinite;
+}
+
+/* Animación para el indicador "en vivo" */
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 1;
+  }
+}

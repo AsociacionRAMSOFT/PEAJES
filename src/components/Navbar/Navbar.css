@@ -1,0 +1,78 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem; /* Aumentamos el padding lateral */
+  background-color: #212529; /* Nuevo color de fondo oscuro */
+  color: white;
+  border-bottom: 1px solid #333; /* Un borde sutil abajo */
+}
+
+.navbar-logo img {
+  height: 45px; /* Ajusta la altura de tu logo */
+}
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.5rem; /* Espacio entre los links */
+}
+
+.navbar-links li {
+  position: relative; /* Necesario para el subrayado */
+  padding: 0.5rem 0;
+}
+
+.navbar-links a {
+  color: #adb5bd; /* Un gris claro para los links inactivos */
+  text-decoration: none;
+  font-weight: 700; /* Letra más gruesa */
+  text-transform: uppercase; /* Letras en mayúscula */
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: white;
+}
+
+/* Estilo para el link activo */
+.navbar-links li.active a {
+  color: white; /* El link activo es blanco */
+}
+
+.navbar-links li.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: white; /* La línea blanca de abajo */
+}
+
+/* Botones de autenticación */
+.navbar-auth .auth-button {
+  background-color: #F37F21;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.auth-button.logout {
+    background-color: #6c757d; /* Un color gris para logout */
+}
+
+/* Responsive (simplificado por ahora) */
+@media (max-width: 992px) {
+  .navbar-links {
+    display: none; 
+  }
+}
